@@ -1,0 +1,4946 @@
+{
+ "aligned": {
+  "boxes": {
+   "A": {
+    "name": "Box A",
+    "socket_mode": [
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "OUT"
+    ],
+    "spare": []
+   },
+   "B": {
+    "name": "Box B",
+    "socket_mode": [
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "OUT"
+    ],
+    "spare": []
+   },
+   "C": {
+    "name": "Box C",
+    "socket_mode": [
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "OUT"
+    ],
+    "spare": []
+   },
+   "D": {
+    "name": "Box D",
+    "socket_mode": [
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "OUT"
+    ],
+    "spare": []
+   },
+   "E": {
+    "name": "Box E",
+    "socket_mode": [
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN"
+    ],
+    "spare": []
+   },
+   "F": {
+    "name": "Box F",
+    "socket_mode": [
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN"
+    ],
+    "spare": []
+   },
+   "G": {
+    "name": "Box G",
+    "socket_mode": [
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "IN",
+     "OUT",
+     "OUT"
+    ],
+    "spare": []
+   }
+  },
+  "config": {
+   "boxes": 7,
+   "fixed": 8,
+   "inputs": 52,
+   "outputs": 24,
+   "sockets": 12
+  },
+  "desk": {
+   "iem": true,
+   "on": true,
+   "pos": [
+    0.0,
+    0.5
+   ],
+   "rf": true
+  },
+  "format": "stagebox-festival",
+  "info": {
+   "date": "",
+   "engineer": "",
+   "venue": ""
+  },
+  "inputs": [
+   {
+    "box": "A",
+    "gear": "Beta 91",
+    "group": "Drums",
+    "location": "Drums",
+    "name": "Kick",
+    "note": "",
+    "socket": 1
+   },
+   {
+    "box": "A",
+    "gear": "SM57",
+    "group": "Drums",
+    "location": "Drums",
+    "name": "Snare",
+    "note": "",
+    "socket": 4
+   },
+   {
+    "box": "A",
+    "gear": "MD421",
+    "group": "Brass/Wind",
+    "location": "Stage L",
+    "name": "Trumpet",
+    "note": "",
+    "pos": [
+     0.48,
+     0.18
+    ],
+    "socket": 2
+   },
+   {
+    "box": "A",
+    "gear": "MD421",
+    "group": "Brass/Wind",
+    "location": "Stage L",
+    "name": "Trombone",
+    "note": "",
+    "socket": 3
+   },
+   {
+    "box": "---",
+    "direct": "MON",
+    "gear": "Beta 98 wireless",
+    "group": "Brass/Wind",
+    "location": "Stage R",
+    "name": "Sax",
+    "note": "\u21b3 direct to monitor desk (local input)",
+    "socket": 0
+   },
+   {
+    "box": "A",
+    "gear": "SM58",
+    "group": "Vocals",
+    "location": "Center",
+    "name": "Lead Vocal",
+    "note": "",
+    "socket": 5
+   },
+   {
+    "box": "B",
+    "gear": "SM57",
+    "group": "Guitars",
+    "location": "Stage R",
+    "name": "Guitar Left",
+    "note": "",
+    "socket": 1
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0
+   }
+  ],
+  "outputs": [
+   {
+    "box": "C",
+    "gear": "",
+    "location": "Center",
+    "name": "Wedge 1",
+    "note": "",
+    "socket": 12,
+    "type": "Aux"
+   },
+   {
+    "box": "G",
+    "gear": "",
+    "location": "Stage L",
+    "name": "Wedge 2",
+    "note": "",
+    "socket": 12,
+    "type": "Aux"
+   },
+   {
+    "box": "A",
+    "gear": "",
+    "location": "Stage R",
+    "name": "Wedge 3",
+    "note": "",
+    "socket": 12,
+    "type": "Aux"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   },
+   {
+    "box": "---",
+    "gear": "",
+    "location": "",
+    "name": "",
+    "note": "",
+    "socket": 0,
+    "type": "---"
+   }
+  ],
+  "show_name": "Brass Machine",
+  "version": 4
+ },
+ "auto_boxes": [
+  {
+   "A": [
+    0.386,
+    0.154
+   ],
+   "B": [
+    0.875,
+    0.455
+   ],
+   "C": [
+    0.5,
+    0.455
+   ],
+   "D": [
+    0.5,
+    0.939
+   ],
+   "E": [
+    0.125,
+    0.879
+   ],
+   "F": [
+    0.5,
+    0.08
+   ],
+   "G": [
+    0.125,
+    0.455
+   ]
+  },
+  {
+   "A": [
+    0.125,
+    0.455
+   ],
+   "B": [
+    0.471,
+    0.339
+   ],
+   "C": [
+    0.5,
+    0.08
+   ],
+   "D": [
+    0.18,
+    0.2
+   ],
+   "E": [
+    0.82,
+    0.2
+   ],
+   "F": [
+    0.875,
+    0.455
+   ],
+   "G": [
+    0.32,
+    0.9
+   ]
+  },
+  {
+   "A": [
+    0.446,
+    0.278
+   ],
+   "B": [
+    0.125,
+    0.455
+   ],
+   "C": [
+    0.5,
+    0.08
+   ],
+   "D": [
+    0.18,
+    0.2
+   ],
+   "E": [
+    0.82,
+    0.2
+   ],
+   "F": [
+    0.32,
+    0.9
+   ],
+   "G": [
+    0.875,
+    0.455
+   ]
+  },
+  {
+   "A": [
+    0.125,
+    0.455
+   ],
+   "B": [
+    0.471,
+    0.339
+   ],
+   "C": [
+    0.5,
+    0.08
+   ],
+   "D": [
+    0.18,
+    0.2
+   ],
+   "E": [
+    0.82,
+    0.2
+   ],
+   "F": [
+    0.875,
+    0.455
+   ],
+   "G": [
+    0.32,
+    0.9
+   ]
+  }
+ ],
+ "changeover": {
+  "acade000>acade001": {
+   "counts": {
+    "change": 5,
+    "keep": 0,
+    "plug": 3,
+    "switch": 6,
+    "unplug": 17
+   },
+   "estimate": 35,
+   "gap": 15,
+   "needed": 25,
+   "rows": [
+    {
+     "action": "change",
+     "box": "A",
+     "from": "I01 Kick In",
+     "kind": "in",
+     "note": "\u201cKick In\u201d continues at B S03 in the next act",
+     "score": 0.3,
+     "socket": 1,
+     "switch": "",
+     "to": "I06 Playback L"
+    },
+    {
+     "action": "unplug",
+     "box": "A",
+     "from": "I02 Kick Out",
+     "kind": "in",
+     "note": "\u201cKick Out\u201d continues at B S03 in the next act",
+     "score": 0.0,
+     "socket": 2,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "A",
+     "from": "I03 Snare Top",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 3,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "A",
+     "from": "I04 Snare Bottom",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 4,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "A",
+     "from": "I05 Hi-Hat",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 5,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "A",
+     "from": "I06 Tom 1",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 6,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "A",
+     "from": "I07 Floor Tom",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 7,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "A",
+     "from": "I08 OH L",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 8,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "A",
+     "from": "I09 OH R",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 9,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "A",
+     "from": "O05 Drum Fill",
+     "kind": "out",
+     "note": "",
+     "score": 0.0,
+     "socket": 12,
+     "switch": "OUT \u2192 IN",
+     "to": ""
+    },
+    {
+     "action": "change",
+     "box": "B",
+     "from": "I11 Gtr L",
+     "kind": "in",
+     "note": "",
+     "score": 0.17,
+     "socket": 1,
+     "switch": "",
+     "to": "I03 Vox 1"
+    },
+    {
+     "action": "change",
+     "box": "B",
+     "from": "I12 Gtr R",
+     "kind": "in",
+     "note": "",
+     "score": 0.17,
+     "socket": 2,
+     "switch": "",
+     "to": "I04 Vox 2"
+    },
+    {
+     "action": "change",
+     "box": "B",
+     "from": "I13 Keys L",
+     "kind": "in",
+     "note": "same source was at A S01 in the previous act",
+     "score": 0.17,
+     "socket": 3,
+     "switch": "",
+     "to": "I05 Bass Drum"
+    },
+    {
+     "action": "unplug",
+     "box": "B",
+     "from": "I14 Keys R",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 4,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "B",
+     "from": "I17 BV 2",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 5,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "plug",
+     "box": "B",
+     "from": "",
+     "kind": "out",
+     "note": "same source was at G S12 in the previous act",
+     "score": 0.0,
+     "socket": 11,
+     "switch": "IN \u2192 OUT",
+     "to": "O02 Wedge 2"
+    },
+    {
+     "action": "change",
+     "box": "B",
+     "from": "O06 Side Fill L",
+     "kind": "out",
+     "note": "same source was at C S12 in the previous act",
+     "score": 0.2833333333333333,
+     "socket": 12,
+     "switch": "",
+     "to": "O01 Wedge 1"
+    },
+    {
+     "action": "unplug",
+     "box": "C",
+     "from": "O03 Wedge 1",
+     "kind": "out",
+     "note": "\u201cWedge 1\u201d continues at B S12 in the next act",
+     "score": 0.0,
+     "socket": 12,
+     "switch": "OUT \u2192 IN",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "D",
+     "from": "O08 Record L",
+     "kind": "out",
+     "note": "",
+     "score": 0.0,
+     "socket": 12,
+     "switch": "OUT \u2192 IN",
+     "to": ""
+    },
+    {
+     "action": "plug",
+     "box": "F",
+     "from": "",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 1,
+     "switch": "",
+     "to": "I01 Acoustic DI"
+    },
+    {
+     "action": "plug",
+     "box": "F",
+     "from": "",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 2,
+     "switch": "",
+     "to": "I02 Acoustic Mic"
+    },
+    {
+     "action": "unplug",
+     "box": "G",
+     "from": "I10 Bass DI",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 1,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "G",
+     "from": "I16 BV 1",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 2,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "G",
+     "from": "O07 Side Fill R",
+     "kind": "out",
+     "note": "",
+     "score": 0.0,
+     "socket": 11,
+     "switch": "OUT \u2192 IN",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "G",
+     "from": "O04 Wedge 2",
+     "kind": "out",
+     "note": "\u201cWedge 2\u201d continues at B S11 in the next act",
+     "score": 0.0,
+     "socket": 12,
+     "switch": "OUT \u2192 IN",
+     "to": ""
+    }
+   ]
+  },
+  "acade001>acade002": {
+   "counts": {
+    "change": 3,
+    "keep": 0,
+    "plug": 6,
+    "switch": 3,
+    "unplug": 5
+   },
+   "estimate": 24,
+   "gap": 15,
+   "needed": 14,
+   "rows": [
+    {
+     "action": "change",
+     "box": "A",
+     "from": "I06 Playback L",
+     "kind": "in",
+     "note": "same source was at B S03 in the previous act",
+     "score": 0.24285714285714283,
+     "socket": 1,
+     "switch": "",
+     "to": "I01 Kick"
+    },
+    {
+     "action": "plug",
+     "box": "A",
+     "from": "",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 2,
+     "switch": "",
+     "to": "I02 Snare"
+    },
+    {
+     "action": "plug",
+     "box": "A",
+     "from": "",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 3,
+     "switch": "",
+     "to": "I03 Trumpet"
+    },
+    {
+     "action": "plug",
+     "box": "A",
+     "from": "",
+     "kind": "in",
+     "note": "same source was at B S01 in the previous act",
+     "score": 0.0,
+     "socket": 4,
+     "switch": "",
+     "to": "I06 Lead Vocal"
+    },
+    {
+     "action": "plug",
+     "box": "A",
+     "from": "",
+     "kind": "out",
+     "note": "same source was at B S12 in the previous act",
+     "score": 0.0,
+     "socket": 12,
+     "switch": "IN \u2192 OUT",
+     "to": "O01 Wedge 1"
+    },
+    {
+     "action": "change",
+     "box": "B",
+     "from": "I03 Vox 1",
+     "kind": "in",
+     "note": "\u201cVox 1\u201d continues at A S04 in the next act",
+     "score": 0.17,
+     "socket": 1,
+     "switch": "",
+     "to": "I07 Guitar Left"
+    },
+    {
+     "action": "unplug",
+     "box": "B",
+     "from": "I04 Vox 2",
+     "kind": "in",
+     "note": "\u201cVox 2\u201d continues at A S04 in the next act",
+     "score": 0.0,
+     "socket": 2,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "B",
+     "from": "I05 Bass Drum",
+     "kind": "in",
+     "note": "\u201cBass Drum\u201d continues at A S01 in the next act",
+     "score": 0.0,
+     "socket": 3,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "B",
+     "from": "O02 Wedge 2",
+     "kind": "out",
+     "note": "\u201cWedge 2\u201d continues at G S12 in the next act",
+     "score": 0.0,
+     "socket": 11,
+     "switch": "OUT \u2192 IN",
+     "to": ""
+    },
+    {
+     "action": "change",
+     "box": "B",
+     "from": "O01 Wedge 1",
+     "kind": "out",
+     "note": "similar but not identical (50%); \u201cWedge 1\u201d continues at A S12 in the next act",
+     "score": 0.5,
+     "socket": 12,
+     "switch": "",
+     "to": "O03 Wedge 3"
+    },
+    {
+     "action": "unplug",
+     "box": "F",
+     "from": "I01 Acoustic DI",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 1,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "unplug",
+     "box": "F",
+     "from": "I02 Acoustic Mic",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 2,
+     "switch": "",
+     "to": ""
+    },
+    {
+     "action": "plug",
+     "box": "G",
+     "from": "",
+     "kind": "in",
+     "note": "",
+     "score": 0.0,
+     "socket": 1,
+     "switch": "",
+     "to": "I04 Trombone"
+    },
+    {
+     "action": "plug",
+     "box": "G",
+     "from": "",
+     "kind": "out",
+     "note": "same source was at B S11 in the previous act",
+     "score": 0.0,
+     "socket": 12,
+     "switch": "IN \u2192 OUT",
+     "to": "O02 Wedge 2"
+    }
+   ]
+  }
+ },
+ "csv": "Act,Day,Stage,Start,End,Kind,CH,Name,Type,Box,Socket,Dir,Gear,Location,Note\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,1,Kick In,,A,1,IN,Beta 91,Drums,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,2,Kick Out,,A,2,IN,Beta 52,Drums,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,3,Snare Top,,A,3,IN,SM57,Drums,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,4,Snare Bottom,,A,4,IN,e604,Drums,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,5,Hi-Hat,,A,5,IN,SM81,Drums,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,6,Tom 1,,A,6,IN,e604,Drums,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,7,Floor Tom,,A,7,IN,e604,Drums,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,8,OH L,,A,8,IN,KM184,Drums,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,9,OH R,,A,9,IN,KM184,Drums,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,10,Bass DI,,G,1,IN,Radial DI,Stage R,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,11,Gtr L,,B,1,IN,SM57,Stage L,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,12,Gtr R,,B,2,IN,e906,Stage L,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,13,Keys L,,B,3,IN,DI,Stage L,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,14,Keys R,,B,4,IN,DI,Stage L,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,15,Lead Vox,,,,,ULXD wireless,Center,\u21b3 direct to monitor desk (local input)\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,16,BV 1,,G,2,IN,SM58,Stage R,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,17,BV 2,,B,5,IN,SM58 48V,Stage L,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,18,TB Mon,,,,,SM58,Monitor World,\u21b3 direct to monitor desk (local input)\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Input,19,FOH Talkback,,,,,SM58,FOH,\u21b3 direct to FOH desk (local input)\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Output,1,IEM 1,Aux,,,,PSM1000,Center,\u21b3 direct to monitor desk (local input)\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Output,2,IEM 2,Aux,,,,PSM1000,Stage L,\u21b3 direct to monitor desk (local input)\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Output,3,Wedge 1,Aux,C,12,OUT,,Center,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Output,4,Wedge 2,Aux,G,12,OUT,,Stage R,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Output,5,Drum Fill,Aux,A,12,OUT,,Drums,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Output,6,Side Fill L,Aux,B,12,OUT,,Stage L,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Output,7,Side Fill R,Aux,G,11,OUT,,Stage R,\r\nThe Loud Ones,2026-07-10,Main Stage,18:00,19:00,Output,8,Record L,Record,D,12,OUT,,FOH,\r\nQuiet Duo,2026-07-10,Main Stage,19:15,19:45,Input,1,Acoustic DI,,F,1,IN,Radial DI,Stage L,\r\nQuiet Duo,2026-07-10,Main Stage,19:15,19:45,Input,2,Acoustic Mic,,F,2,IN,KM184,Stage L,\r\nQuiet Duo,2026-07-10,Main Stage,19:15,19:45,Input,3,Vox 1,,B,1,IN,SM58,Center,\r\nQuiet Duo,2026-07-10,Main Stage,19:15,19:45,Input,4,Vox 2,,B,2,IN,SM58,Center,\r\nQuiet Duo,2026-07-10,Main Stage,19:15,19:45,Input,5,Bass Drum,,B,3,IN,D112,Drums,\r\nQuiet Duo,2026-07-10,Main Stage,19:15,19:45,Input,6,Playback L,,A,1,IN,DI,Stage R,\r\nQuiet Duo,2026-07-10,Main Stage,19:15,19:45,Output,1,Wedge 1,Aux,B,12,OUT,,Center,\r\nQuiet Duo,2026-07-10,Main Stage,19:15,19:45,Output,2,Wedge 2,Aux,B,11,OUT,,Center,\r\nQuiet Duo,2026-07-10,Main Stage,19:15,19:45,Output,3,IEM 3,Aux,,,,G4,Stage L,\u21b3 direct to monitor desk (local input)\r\nBrass Machine,2026-07-10,Main Stage,20:00,21:00,Input,1,Kick,,A,1,IN,Beta 91,Drums,\r\nBrass Machine,2026-07-10,Main Stage,20:00,21:00,Input,2,Snare,,A,2,IN,SM57,Drums,\r\nBrass Machine,2026-07-10,Main Stage,20:00,21:00,Input,3,Trumpet,,A,3,IN,MD421,Stage L,\r\nBrass Machine,2026-07-10,Main Stage,20:00,21:00,Input,4,Trombone,,G,1,IN,MD421,Stage L,\r\nBrass Machine,2026-07-10,Main Stage,20:00,21:00,Input,5,Sax,,,,,Beta 98 wireless,Stage R,\u21b3 direct to monitor desk (local input)\r\nBrass Machine,2026-07-10,Main Stage,20:00,21:00,Input,6,Lead Vocal,,A,4,IN,SM58,Center,\r\nBrass Machine,2026-07-10,Main Stage,20:00,21:00,Input,7,Guitar Left,,B,1,IN,SM57,Stage R,\r\nBrass Machine,2026-07-10,Main Stage,20:00,21:00,Output,1,Wedge 1,Aux,A,12,OUT,,Center,\r\nBrass Machine,2026-07-10,Main Stage,20:00,21:00,Output,2,Wedge 2,Aux,G,12,OUT,,Stage L,\r\nBrass Machine,2026-07-10,Main Stage,20:00,21:00,Output,3,Wedge 3,Aux,B,12,OUT,,Stage R,\r\nQuiet Duo,2026-07-11,Second Stage,17:00,17:40,Input,1,Acoustic DI,,F,1,IN,Radial DI,Stage L,\r\nQuiet Duo,2026-07-11,Second Stage,17:00,17:40,Input,2,Acoustic Mic,,F,2,IN,KM184,Stage L,\r\nQuiet Duo,2026-07-11,Second Stage,17:00,17:40,Input,3,Vox 1,,B,1,IN,SM58,Center,\r\nQuiet Duo,2026-07-11,Second Stage,17:00,17:40,Input,4,Vox 2,,B,2,IN,SM58,Center,\r\nQuiet Duo,2026-07-11,Second Stage,17:00,17:40,Input,5,Bass Drum,,B,3,IN,D112,Drums,\r\nQuiet Duo,2026-07-11,Second Stage,17:00,17:40,Input,6,Playback L,,A,1,IN,DI,Stage R,\r\nQuiet Duo,2026-07-11,Second Stage,17:00,17:40,Output,1,Wedge 1,Aux,B,12,OUT,,Center,\r\nQuiet Duo,2026-07-11,Second Stage,17:00,17:40,Output,2,Wedge 2,Aux,B,11,OUT,,Center,\r\nQuiet Duo,2026-07-11,Second Stage,17:00,17:40,Output,3,IEM 3,Aux,,,,G4,Stage L,\u21b3 direct to monitor desk (local input)\r\n",
+ "diff": [
+  "Show name: \u201cThe Loud Ones\u201d \u2192 \u201cQuiet Duo\u201d",
+  "Box A S12 switched OUT \u2192 IN",
+  "Box B S11 switched IN \u2192 OUT",
+  "Box C S12 switched OUT \u2192 IN",
+  "Box D S12 switched OUT \u2192 IN",
+  "Box G S11 switched OUT \u2192 IN",
+  "Box G S12 switched OUT \u2192 IN",
+  "I01 Acoustic DI: name \u201cKick In\u201d \u2192 \u201cAcoustic DI\u201d; location \u201cDrums\u201d \u2192 \u201cStage L\u201d; patch A S01 \u2192 F S01",
+  "I02 Acoustic Mic: name \u201cKick Out\u201d \u2192 \u201cAcoustic Mic\u201d; location \u201cDrums\u201d \u2192 \u201cStage L\u201d; patch A S02 \u2192 F S02",
+  "I03 Vox 1: name \u201cSnare Top\u201d \u2192 \u201cVox 1\u201d; location \u201cDrums\u201d \u2192 \u201cCenter\u201d; patch A S03 \u2192 B S01",
+  "I04 Vox 2: name \u201cSnare Bottom\u201d \u2192 \u201cVox 2\u201d; location \u201cDrums\u201d \u2192 \u201cCenter\u201d; patch A S04 \u2192 B S02",
+  "I05 Bass Drum: name \u201cHi-Hat\u201d \u2192 \u201cBass Drum\u201d; patch A S05 \u2192 B S03",
+  "I06 Playback L: name \u201cTom 1\u201d \u2192 \u201cPlayback L\u201d; location \u201cDrums\u201d \u2192 \u201cStage R\u201d; patch A S06 \u2192 A S01",
+  "I07 Floor Tom: name \u201cFloor Tom\u201d \u2192 \u201c\u201d; location \u201cDrums\u201d \u2192 \u201c\u201d; patch A S07 \u2192 \u2014",
+  "I08 OH L: name \u201cOH L\u201d \u2192 \u201c\u201d; location \u201cDrums\u201d \u2192 \u201c\u201d; patch A S08 \u2192 \u2014",
+  "I09 OH R: name \u201cOH R\u201d \u2192 \u201c\u201d; location \u201cDrums\u201d \u2192 \u201c\u201d; patch A S09 \u2192 \u2014",
+  "I10 Bass DI: name \u201cBass DI\u201d \u2192 \u201c\u201d; location \u201cStage R\u201d \u2192 \u201c\u201d; patch G S01 \u2192 \u2014",
+  "I11 Gtr L: name \u201cGtr L\u201d \u2192 \u201c\u201d; location \u201cStage L\u201d \u2192 \u201c\u201d; patch B S01 \u2192 \u2014",
+  "I12 Gtr R: name \u201cGtr R\u201d \u2192 \u201c\u201d; location \u201cStage L\u201d \u2192 \u201c\u201d; patch B S02 \u2192 \u2014",
+  "I13 Keys L: name \u201cKeys L\u201d \u2192 \u201c\u201d; location \u201cStage L\u201d \u2192 \u201c\u201d; patch B S03 \u2192 \u2014",
+  "I14 Keys R: name \u201cKeys R\u201d \u2192 \u201c\u201d; location \u201cStage L\u201d \u2192 \u201c\u201d; patch B S04 \u2192 \u2014",
+  "I15 Lead Vox: name \u201cLead Vox\u201d \u2192 \u201c\u201d; location \u201cCenter\u201d \u2192 \u201c\u201d; note \u201c\u21b3 direct to monitor desk (local input)\u201d \u2192 \u201c\u201d",
+  "I16 BV 1: name \u201cBV 1\u201d \u2192 \u201c\u201d; location \u201cStage R\u201d \u2192 \u201c\u201d; patch G S02 \u2192 \u2014",
+  "I17 BV 2: name \u201cBV 2\u201d \u2192 \u201c\u201d; location \u201cStage L\u201d \u2192 \u201c\u201d; patch B S05 \u2192 \u2014",
+  "I18 TB Mon: name \u201cTB Mon\u201d \u2192 \u201c\u201d; location \u201cMonitor World\u201d \u2192 \u201c\u201d; note \u201c\u21b3 direct to monitor desk (local input)\u201d \u2192 \u201c\u201d",
+  "I19 FOH Talkback: name \u201cFOH Talkback\u201d \u2192 \u201c\u201d; location \u201cFOH\u201d \u2192 \u201c\u201d; note \u201c\u21b3 direct to FOH desk (local input)\u201d \u2192 \u201c\u201d",
+  "O01 Wedge 1: name \u201cIEM 1\u201d \u2192 \u201cWedge 1\u201d; note \u201c\u21b3 direct to monitor desk (local input)\u201d \u2192 \u201c\u201d; patch \u2014 \u2192 B S12",
+  "O02 Wedge 2: name \u201cIEM 2\u201d \u2192 \u201cWedge 2\u201d; location \u201cStage L\u201d \u2192 \u201cCenter\u201d; note \u201c\u21b3 direct to monitor desk (local input)\u201d \u2192 \u201c\u201d; patch \u2014 \u2192 B S11",
+  "O03 IEM 3: name \u201cWedge 1\u201d \u2192 \u201cIEM 3\u201d; location \u201cCenter\u201d \u2192 \u201cStage L\u201d; note \u201c\u201d \u2192 \u201c\u21b3 direct to monitor desk (local input)\u201d; patch C S12 \u2192 \u2014",
+  "O04 Wedge 2: name \u201cWedge 2\u201d \u2192 \u201c\u201d; type \u201cAux\u201d \u2192 \u201c---\u201d; location \u201cStage R\u201d \u2192 \u201c\u201d; patch G S12 \u2192 \u2014",
+  "O05 Drum Fill: name \u201cDrum Fill\u201d \u2192 \u201c\u201d; type \u201cAux\u201d \u2192 \u201c---\u201d; location \u201cDrums\u201d \u2192 \u201c\u201d; patch A S12 \u2192 \u2014",
+  "O06 Side Fill L: name \u201cSide Fill L\u201d \u2192 \u201c\u201d; type \u201cAux\u201d \u2192 \u201c---\u201d; location \u201cStage L\u201d \u2192 \u201c\u201d; patch B S12 \u2192 \u2014",
+  "O07 Side Fill R: name \u201cSide Fill R\u201d \u2192 \u201c\u201d; type \u201cAux\u201d \u2192 \u201c---\u201d; location \u201cStage R\u201d \u2192 \u201c\u201d; patch G S11 \u2192 \u2014",
+  "O08 Record L: name \u201cRecord L\u201d \u2192 \u201c\u201d; type \u201cRecord\u201d \u2192 \u201c---\u201d; location \u201cFOH\u201d \u2192 \u201c\u201d; patch D S12 \u2192 \u2014"
+ ],
+ "equipment": [
+  [
+   [
+    "DI boxes",
+    "DI",
+    3
+   ],
+   [
+    "In-ear mixes",
+    "count",
+    2
+   ],
+   [
+    "Microphones",
+    "BETA 52",
+    1
+   ],
+   [
+    "Microphones",
+    "BETA 91",
+    1
+   ],
+   [
+    "Microphones",
+    "E604",
+    3
+   ],
+   [
+    "Microphones",
+    "E906",
+    1
+   ],
+   [
+    "Microphones",
+    "KM184",
+    2
+   ],
+   [
+    "Microphones",
+    "SM57",
+    2
+   ],
+   [
+    "Microphones",
+    "SM58",
+    3
+   ],
+   [
+    "Microphones",
+    "SM58 48V",
+    1
+   ],
+   [
+    "Microphones",
+    "SM81",
+    1
+   ],
+   [
+    "Other outputs",
+    "count",
+    1
+   ],
+   [
+    "Power",
+    "48V phantom channels",
+    1
+   ],
+   [
+    "Side / drum fills",
+    "count",
+    2
+   ],
+   [
+    "Wedges",
+    "count",
+    2
+   ],
+   [
+    "Wireless",
+    "ULXD wireless",
+    1
+   ]
+  ],
+  [
+   [
+    "DI boxes",
+    "DI",
+    2
+   ],
+   [
+    "In-ear mixes",
+    "count",
+    1
+   ],
+   [
+    "Microphones",
+    "D112",
+    1
+   ],
+   [
+    "Microphones",
+    "KM184",
+    1
+   ],
+   [
+    "Microphones",
+    "SM58",
+    2
+   ],
+   [
+    "Wedges",
+    "count",
+    2
+   ]
+  ],
+  [
+   [
+    "Microphones",
+    "BETA 91",
+    1
+   ],
+   [
+    "Microphones",
+    "MD421",
+    2
+   ],
+   [
+    "Microphones",
+    "SM57",
+    2
+   ],
+   [
+    "Microphones",
+    "SM58",
+    1
+   ],
+   [
+    "Wedges",
+    "count",
+    3
+   ],
+   [
+    "Wireless",
+    "Beta 98 wireless",
+    1
+   ]
+  ],
+  [
+   [
+    "DI boxes",
+    "DI",
+    2
+   ],
+   [
+    "In-ear mixes",
+    "count",
+    1
+   ],
+   [
+    "Microphones",
+    "D112",
+    1
+   ],
+   [
+    "Microphones",
+    "KM184",
+    1
+   ],
+   [
+    "Microphones",
+    "SM58",
+    2
+   ],
+   [
+    "Wedges",
+    "count",
+    2
+   ]
+  ]
+ ],
+ "file": {
+  "acts": [
+   {
+    "contact": "",
+    "day": 0,
+    "end": "19:00",
+    "id": "acade000",
+    "notes": "",
+    "patch": {
+     "boxes": {
+      "A": {
+       "name": "Box A",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "OUT"
+       ],
+       "spare": []
+      },
+      "B": {
+       "name": "Box B",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "OUT"
+       ],
+       "spare": []
+      },
+      "C": {
+       "name": "Box C",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "OUT"
+       ],
+       "spare": []
+      },
+      "D": {
+       "name": "Box D",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "OUT"
+       ],
+       "spare": []
+      },
+      "E": {
+       "name": "Box E",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "F": {
+       "name": "Box F",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "G": {
+       "name": "Box G",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "OUT",
+        "OUT"
+       ],
+       "spare": []
+      }
+     },
+     "config": {
+      "boxes": 7,
+      "fixed": 8,
+      "inputs": 52,
+      "outputs": 24,
+      "sockets": 12
+     },
+     "desk": {
+      "iem": true,
+      "on": true,
+      "pos": [
+       0.0,
+       0.5
+      ],
+      "rf": true
+     },
+     "format": "stagebox-festival",
+     "info": {
+      "date": "",
+      "engineer": "",
+      "venue": ""
+     },
+     "inputs": [
+      {
+       "box": "A",
+       "gear": "Beta 91",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "Kick In",
+       "note": "",
+       "socket": 1
+      },
+      {
+       "box": "A",
+       "gear": "Beta 52",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "Kick Out",
+       "note": "",
+       "socket": 2
+      },
+      {
+       "box": "A",
+       "gear": "SM57",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "Snare Top",
+       "note": "",
+       "pos": [
+        0.48,
+        0.18
+       ],
+       "socket": 3
+      },
+      {
+       "box": "A",
+       "gear": "e604",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "Snare Bottom",
+       "note": "",
+       "socket": 4
+      },
+      {
+       "box": "A",
+       "gear": "SM81",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "Hi-Hat",
+       "note": "",
+       "socket": 5
+      },
+      {
+       "box": "A",
+       "gear": "e604",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "Tom 1",
+       "note": "",
+       "socket": 6
+      },
+      {
+       "box": "A",
+       "gear": "e604",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "Floor Tom",
+       "note": "",
+       "socket": 7
+      },
+      {
+       "box": "A",
+       "gear": "KM184",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "OH L",
+       "note": "",
+       "socket": 8
+      },
+      {
+       "box": "A",
+       "gear": "KM184",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "OH R",
+       "note": "",
+       "socket": 9
+      },
+      {
+       "box": "G",
+       "gear": "Radial DI",
+       "group": "Bass",
+       "location": "Stage R",
+       "name": "Bass DI",
+       "note": "",
+       "socket": 1
+      },
+      {
+       "box": "B",
+       "gear": "SM57",
+       "group": "Guitars",
+       "location": "Stage L",
+       "name": "Gtr L",
+       "note": "",
+       "socket": 1
+      },
+      {
+       "box": "B",
+       "gear": "e906",
+       "group": "Guitars",
+       "location": "Stage L",
+       "name": "Gtr R",
+       "note": "",
+       "socket": 2
+      },
+      {
+       "box": "B",
+       "gear": "DI",
+       "group": "Keys",
+       "location": "Stage L",
+       "name": "Keys L",
+       "note": "",
+       "socket": 3
+      },
+      {
+       "box": "B",
+       "gear": "DI",
+       "group": "Keys",
+       "location": "Stage L",
+       "name": "Keys R",
+       "note": "",
+       "socket": 4
+      },
+      {
+       "box": "---",
+       "direct": "MON",
+       "gear": "ULXD wireless",
+       "group": "Vocals",
+       "location": "Center",
+       "name": "Lead Vox",
+       "note": "\u21b3 direct to monitor desk (local input)",
+       "socket": 0
+      },
+      {
+       "box": "G",
+       "gear": "SM58",
+       "group": "Vocals",
+       "location": "Stage R",
+       "name": "BV 1",
+       "note": "",
+       "socket": 2
+      },
+      {
+       "box": "B",
+       "gear": "SM58 48V",
+       "group": "Vocals",
+       "location": "Stage L",
+       "name": "BV 2",
+       "note": "",
+       "socket": 5
+      },
+      {
+       "box": "---",
+       "direct": "MON",
+       "gear": "SM58",
+       "group": "Talkback",
+       "location": "Monitor World",
+       "name": "TB Mon",
+       "note": "\u21b3 direct to monitor desk (local input)",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "direct": "FOH",
+       "gear": "SM58",
+       "group": "Talkback",
+       "location": "FOH",
+       "name": "FOH Talkback",
+       "note": "\u21b3 direct to FOH desk (local input)",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      }
+     ],
+     "outputs": [
+      {
+       "box": "---",
+       "direct": "MON",
+       "gear": "PSM1000",
+       "location": "Center",
+       "name": "IEM 1",
+       "note": "\u21b3 direct to monitor desk (local input)",
+       "socket": 0,
+       "type": "Aux"
+      },
+      {
+       "box": "---",
+       "direct": "MON",
+       "gear": "PSM1000",
+       "location": "Stage L",
+       "name": "IEM 2",
+       "note": "\u21b3 direct to monitor desk (local input)",
+       "socket": 0,
+       "type": "Aux"
+      },
+      {
+       "box": "C",
+       "gear": "",
+       "location": "Center",
+       "name": "Wedge 1",
+       "note": "",
+       "socket": 12,
+       "type": "Aux"
+      },
+      {
+       "box": "G",
+       "gear": "",
+       "location": "Stage R",
+       "name": "Wedge 2",
+       "note": "",
+       "socket": 12,
+       "type": "Aux"
+      },
+      {
+       "box": "A",
+       "gear": "",
+       "location": "Drums",
+       "name": "Drum Fill",
+       "note": "",
+       "socket": 12,
+       "type": "Aux"
+      },
+      {
+       "box": "B",
+       "gear": "",
+       "location": "Stage L",
+       "name": "Side Fill L",
+       "note": "",
+       "socket": 12,
+       "type": "Aux"
+      },
+      {
+       "box": "G",
+       "gear": "",
+       "location": "Stage R",
+       "name": "Side Fill R",
+       "note": "",
+       "socket": 11,
+       "type": "Aux"
+      },
+      {
+       "box": "D",
+       "gear": "",
+       "location": "FOH",
+       "name": "Record L",
+       "note": "",
+       "socket": 12,
+       "type": "Record"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      }
+     ],
+     "show_name": "The Loud Ones",
+     "version": 4
+    },
+    "snapshots": [],
+    "stage": "Main Stage",
+    "start": "18:00",
+    "status": "Confirmed",
+    "tech": ""
+   },
+   {
+    "contact": "",
+    "day": 0,
+    "end": "19:45",
+    "id": "acade001",
+    "notes": "",
+    "patch": {
+     "boxes": {
+      "A": {
+       "name": "Box A",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "B": {
+       "name": "Box B",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "OUT",
+        "OUT"
+       ],
+       "spare": []
+      },
+      "C": {
+       "name": "Box C",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "D": {
+       "name": "Box D",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "E": {
+       "name": "Box E",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "F": {
+       "name": "Box F",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "G": {
+       "name": "Box G",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      }
+     },
+     "config": {
+      "boxes": 7,
+      "fixed": 8,
+      "inputs": 52,
+      "outputs": 24,
+      "sockets": 12
+     },
+     "desk": {
+      "iem": true,
+      "on": true,
+      "pos": [
+       0.0,
+       0.5
+      ],
+      "rf": true
+     },
+     "format": "stagebox-festival",
+     "info": {
+      "date": "",
+      "engineer": "",
+      "venue": ""
+     },
+     "inputs": [
+      {
+       "box": "F",
+       "gear": "Radial DI",
+       "group": "Guitars",
+       "location": "Stage L",
+       "name": "Acoustic DI",
+       "note": "",
+       "socket": 1
+      },
+      {
+       "box": "F",
+       "gear": "KM184",
+       "group": "Guitars",
+       "location": "Stage L",
+       "name": "Acoustic Mic",
+       "note": "",
+       "socket": 2
+      },
+      {
+       "box": "B",
+       "gear": "SM58",
+       "group": "Vocals",
+       "location": "Center",
+       "name": "Vox 1",
+       "note": "",
+       "pos": [
+        0.48,
+        0.18
+       ],
+       "socket": 1
+      },
+      {
+       "box": "B",
+       "gear": "SM58",
+       "group": "Vocals",
+       "location": "Center",
+       "name": "Vox 2",
+       "note": "",
+       "socket": 2
+      },
+      {
+       "box": "B",
+       "gear": "D112",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "Bass Drum",
+       "note": "",
+       "socket": 3
+      },
+      {
+       "box": "A",
+       "gear": "DI",
+       "group": "Playback",
+       "location": "Stage R",
+       "name": "Playback L",
+       "note": "",
+       "socket": 1
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      }
+     ],
+     "outputs": [
+      {
+       "box": "B",
+       "gear": "",
+       "location": "Center",
+       "name": "Wedge 1",
+       "note": "",
+       "socket": 12,
+       "type": "Aux"
+      },
+      {
+       "box": "B",
+       "gear": "",
+       "location": "Center",
+       "name": "Wedge 2",
+       "note": "",
+       "socket": 11,
+       "type": "Aux"
+      },
+      {
+       "box": "---",
+       "direct": "MON",
+       "gear": "G4",
+       "location": "Stage L",
+       "name": "IEM 3",
+       "note": "\u21b3 direct to monitor desk (local input)",
+       "socket": 0,
+       "type": "Aux"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      }
+     ],
+     "show_name": "Quiet Duo",
+     "version": 4
+    },
+    "snapshots": [],
+    "stage": "Main Stage",
+    "start": "19:15",
+    "status": "Confirmed",
+    "tech": ""
+   },
+   {
+    "contact": "",
+    "day": 0,
+    "end": "21:00",
+    "id": "acade002",
+    "notes": "",
+    "patch": {
+     "boxes": {
+      "A": {
+       "name": "Box A",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "OUT"
+       ],
+       "spare": []
+      },
+      "B": {
+       "name": "Box B",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "OUT"
+       ],
+       "spare": []
+      },
+      "C": {
+       "name": "Box C",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "D": {
+       "name": "Box D",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "E": {
+       "name": "Box E",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "F": {
+       "name": "Box F",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "G": {
+       "name": "Box G",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "OUT"
+       ],
+       "spare": []
+      }
+     },
+     "config": {
+      "boxes": 7,
+      "fixed": 8,
+      "inputs": 52,
+      "outputs": 24,
+      "sockets": 12
+     },
+     "desk": {
+      "iem": true,
+      "on": true,
+      "pos": [
+       0.0,
+       0.5
+      ],
+      "rf": true
+     },
+     "format": "stagebox-festival",
+     "info": {
+      "date": "",
+      "engineer": "",
+      "venue": ""
+     },
+     "inputs": [
+      {
+       "box": "A",
+       "gear": "Beta 91",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "Kick",
+       "note": "",
+       "socket": 1
+      },
+      {
+       "box": "A",
+       "gear": "SM57",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "Snare",
+       "note": "",
+       "socket": 2
+      },
+      {
+       "box": "A",
+       "gear": "MD421",
+       "group": "Brass/Wind",
+       "location": "Stage L",
+       "name": "Trumpet",
+       "note": "",
+       "pos": [
+        0.48,
+        0.18
+       ],
+       "socket": 3
+      },
+      {
+       "box": "G",
+       "gear": "MD421",
+       "group": "Brass/Wind",
+       "location": "Stage L",
+       "name": "Trombone",
+       "note": "",
+       "socket": 1
+      },
+      {
+       "box": "---",
+       "direct": "MON",
+       "gear": "Beta 98 wireless",
+       "group": "Brass/Wind",
+       "location": "Stage R",
+       "name": "Sax",
+       "note": "\u21b3 direct to monitor desk (local input)",
+       "socket": 0
+      },
+      {
+       "box": "A",
+       "gear": "SM58",
+       "group": "Vocals",
+       "location": "Center",
+       "name": "Lead Vocal",
+       "note": "",
+       "socket": 4
+      },
+      {
+       "box": "B",
+       "gear": "SM57",
+       "group": "Guitars",
+       "location": "Stage R",
+       "name": "Guitar Left",
+       "note": "",
+       "socket": 1
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      }
+     ],
+     "outputs": [
+      {
+       "box": "A",
+       "gear": "",
+       "location": "Center",
+       "name": "Wedge 1",
+       "note": "",
+       "socket": 12,
+       "type": "Aux"
+      },
+      {
+       "box": "G",
+       "gear": "",
+       "location": "Stage L",
+       "name": "Wedge 2",
+       "note": "",
+       "socket": 12,
+       "type": "Aux"
+      },
+      {
+       "box": "B",
+       "gear": "",
+       "location": "Stage R",
+       "name": "Wedge 3",
+       "note": "",
+       "socket": 12,
+       "type": "Aux"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      }
+     ],
+     "show_name": "Brass Machine",
+     "version": 4
+    },
+    "snapshots": [],
+    "stage": "Main Stage",
+    "start": "20:00",
+    "status": "Confirmed",
+    "tech": ""
+   },
+   {
+    "contact": "",
+    "day": 1,
+    "end": "17:40",
+    "id": "acade003",
+    "notes": "",
+    "patch": {
+     "boxes": {
+      "A": {
+       "name": "Box A",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "B": {
+       "name": "Box B",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "OUT",
+        "OUT"
+       ],
+       "spare": []
+      },
+      "C": {
+       "name": "Box C",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "D": {
+       "name": "Box D",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "E": {
+       "name": "Box E",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "F": {
+       "name": "Box F",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      },
+      "G": {
+       "name": "Box G",
+       "socket_mode": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+       ],
+       "spare": []
+      }
+     },
+     "config": {
+      "boxes": 7,
+      "fixed": 8,
+      "inputs": 52,
+      "outputs": 24,
+      "sockets": 12
+     },
+     "desk": {
+      "iem": true,
+      "on": true,
+      "pos": [
+       0.0,
+       0.5
+      ],
+      "rf": true
+     },
+     "format": "stagebox-festival",
+     "info": {
+      "date": "",
+      "engineer": "",
+      "venue": ""
+     },
+     "inputs": [
+      {
+       "box": "F",
+       "gear": "Radial DI",
+       "group": "Guitars",
+       "location": "Stage L",
+       "name": "Acoustic DI",
+       "note": "",
+       "socket": 1
+      },
+      {
+       "box": "F",
+       "gear": "KM184",
+       "group": "Guitars",
+       "location": "Stage L",
+       "name": "Acoustic Mic",
+       "note": "",
+       "socket": 2
+      },
+      {
+       "box": "B",
+       "gear": "SM58",
+       "group": "Vocals",
+       "location": "Center",
+       "name": "Vox 1",
+       "note": "",
+       "pos": [
+        0.48,
+        0.18
+       ],
+       "socket": 1
+      },
+      {
+       "box": "B",
+       "gear": "SM58",
+       "group": "Vocals",
+       "location": "Center",
+       "name": "Vox 2",
+       "note": "",
+       "socket": 2
+      },
+      {
+       "box": "B",
+       "gear": "D112",
+       "group": "Drums",
+       "location": "Drums",
+       "name": "Bass Drum",
+       "note": "",
+       "socket": 3
+      },
+      {
+       "box": "A",
+       "gear": "DI",
+       "group": "Playback",
+       "location": "Stage R",
+       "name": "Playback L",
+       "note": "",
+       "socket": 1
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0
+      }
+     ],
+     "outputs": [
+      {
+       "box": "B",
+       "gear": "",
+       "location": "Center",
+       "name": "Wedge 1",
+       "note": "",
+       "socket": 12,
+       "type": "Aux"
+      },
+      {
+       "box": "B",
+       "gear": "",
+       "location": "Center",
+       "name": "Wedge 2",
+       "note": "",
+       "socket": 11,
+       "type": "Aux"
+      },
+      {
+       "box": "---",
+       "direct": "MON",
+       "gear": "G4",
+       "location": "Stage L",
+       "name": "IEM 3",
+       "note": "\u21b3 direct to monitor desk (local input)",
+       "socket": 0,
+       "type": "Aux"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      },
+      {
+       "box": "---",
+       "gear": "",
+       "location": "",
+       "name": "",
+       "note": "",
+       "socket": 0,
+       "type": "---"
+      }
+     ],
+     "show_name": "Quiet Duo",
+     "version": 4
+    },
+    "snapshots": [],
+    "stage": "Second Stage",
+    "start": "17:00",
+    "status": "Confirmed",
+    "tech": ""
+   }
+  ],
+  "current": "acade000",
+  "days": [
+   {
+    "date": "2026-07-10",
+    "label": "Friday"
+   },
+   {
+    "date": "2026-07-11",
+    "label": "Saturday"
+   }
+  ],
+  "event": {
+   "address": "",
+   "aliases": "bd, kick drum, bass drum",
+   "client": "",
+   "co_base": 10,
+   "co_per": 1.0,
+   "contact": "",
+   "curfew": "",
+   "foh": "",
+   "inventory": "",
+   "loadin": "",
+   "logo": "",
+   "monitors": "",
+   "name": "Summer Fest",
+   "notes": "",
+   "pins": [],
+   "prepared_by": "",
+   "producer": "",
+   "revision": "1.0",
+   "stage_colors": {},
+   "stages": [
+    "Main Stage",
+    "Second Stage"
+   ],
+   "venue": "Riverside Park"
+  },
+  "format": "stagebox-festival",
+  "revisions": [],
+  "version": 4
+ },
+ "issues": [
+  [],
+  [],
+  [],
+  []
+ ],
+ "problems": [
+  [
+   "warn",
+   "acade001",
+   "The Loud Ones \u2192 Quiet Duo: gap 15 min but the changeover needs about 35 min"
+  ],
+  [
+   "warn",
+   "acade002",
+   "Quiet Duo \u2192 Brass Machine: gap 15 min but the changeover needs about 24 min"
+  ]
+ ],
+ "roundtrip_equal": true,
+ "similarity": {
+  "Bass Drum|Kick": 1.0,
+  "Gtr L|Guitar Left": 1.0,
+  "Kick In|Kick Out": 0.5,
+  "Kick|BD": 1.0,
+  "Lead Vox|Lead Vocal": 0.9,
+  "OH L|Overhead Left": 1.0,
+  "Snare|Snare Top": 0.9,
+  "Vox 1|Vox 2": 0.5
+ },
+ "txt": "EVENT: Summer Fest\n============================================================================================\nVenue: Riverside Park\nRevision: 1.0\n\n--- Fri 10 Jul \u00b7 Friday ---\n  18:00-19:00  The Loud Ones  [Main Stage] (Confirmed)\n  19:15-19:45  Quiet Duo  [Main Stage] (Confirmed)\n  20:00-21:00  Brass Machine  [Main Stage] (Confirmed)\n\n--- Sat 11 Jul \u00b7 Saturday ---\n  17:00-17:40  Quiet Duo  [Second Stage] (Confirmed)\n\n\n############################################################################################\nACT: The Loud Ones  \u2014  Fri 10 Jul \u00b7 Friday  18:00-19:00  [Main Stage]\n\nPATCH LIST - The Loud Ones\n============================================================================================\n\nSTAGE BOXES\n--------------------------------------------------------------------------------------------\n[A] Box A\n   S01 IN   I01 Kick In  [Drums]\n   S02 IN   I02 Kick Out  [Drums]\n   S03 IN   I03 Snare Top  [Drums]\n   S04 IN   I04 Snare Bottom  [Drums]\n   S05 IN   I05 Hi-Hat  [Drums]\n   S06 IN   I06 Tom 1  [Drums]\n   S07 IN   I07 Floor Tom  [Drums]\n   S08 IN   I08 OH L  [Drums]\n   S09 IN   I09 OH R  [Drums]\n   S10 IN   -\n   S11 IN   -\n   S12 OUT  O05 Drum Fill  [Drums]\n\n[B] Box B\n   S01 IN   I11 Gtr L  [Stage L]\n   S02 IN   I12 Gtr R  [Stage L]\n   S03 IN   I13 Keys L  [Stage L]\n   S04 IN   I14 Keys R  [Stage L]\n   S05 IN   I17 BV 2  [Stage L]\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 OUT  O06 Side Fill L  [Stage L]\n\n[C] Box C\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 OUT  O03 Wedge 1  [Center]\n\n[D] Box D\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 OUT  O08 Record L  [FOH]\n\n[E] Box E\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[F] Box F\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[G] Box G\n   S01 IN   I10 Bass DI  [Stage R]\n   S02 IN   I16 BV 1  [Stage R]\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 OUT  O07 Side Fill R  [Stage R]\n   S12 OUT  O04 Wedge 2  [Stage R]\n\nINPUTS\n--------------------------------------------------------------------------------------------\nCH   NAME                       PATCH    DIR  LOCATION           NOTE\n1    Kick In                    A01      IN   Drums              \n2    Kick Out                   A02      IN   Drums              \n3    Snare Top                  A03      IN   Drums              \n4    Snare Bottom               A04      IN   Drums              \n5    Hi-Hat                     A05      IN   Drums              \n6    Tom 1                      A06      IN   Drums              \n7    Floor Tom                  A07      IN   Drums              \n8    OH L                       A08      IN   Drums              \n9    OH R                       A09      IN   Drums              \n10   Bass DI                    G01      IN   Stage R            \n11   Gtr L                      B01      IN   Stage L            \n12   Gtr R                      B02      IN   Stage L            \n13   Keys L                     B03      IN   Stage L            \n14   Keys R                     B04      IN   Stage L            \n15   Lead Vox                   -             Center             \u21b3 direct to monitor desk (local input)\n16   BV 1                       G02      IN   Stage R            \n17   BV 2                       B05      IN   Stage L            \n18   TB Mon                     -             Monitor World      \u21b3 direct to monitor desk (local input)\n19   FOH Talkback               -             FOH                \u21b3 direct to FOH desk (local input)\n20                              -                                \n21                              -                                \n22                              -                                \n23                              -                                \n24                              -                                \n25                              -                                \n26                              -                                \n27                              -                                \n28                              -                                \n29                              -                                \n30                              -                                \n31                              -                                \n32                              -                                \n33                              -                                \n34                              -                                \n35                              -                                \n36                              -                                \n37                              -                                \n38                              -                                \n39                              -                                \n40                              -                                \n41                              -                                \n42                              -                                \n43                              -                                \n44                              -                                \n45                              -                                \n46                              -                                \n47                              -                                \n48                              -                                \n49                              -                                \n50                              -                                \n51                              -                                \n52                              -                                \n\nOUTPUTS\n--------------------------------------------------------------------------------------------\nOUT  NAME                       TYPE          PATCH    LOCATION           NOTE\n1    IEM 1                      Aux           -        Center             \u21b3 direct to monitor desk (local input)\n2    IEM 2                      Aux           -        Stage L            \u21b3 direct to monitor desk (local input)\n3    Wedge 1                    Aux           C12      Center             \n4    Wedge 2                    Aux           G12      Stage R            \n5    Drum Fill                  Aux           A12      Drums              \n6    Side Fill L                Aux           B12      Stage L            \n7    Side Fill R                Aux           G11      Stage R            \n8    Record L                   Record        D12      FOH                \n9                                             -                           \n10                                            -                           \n11                                            -                           \n12                                            -                           \n13                                            -                           \n14                                            -                           \n15                                            -                           \n16                                            -                           \n17                                            -                           \n18                                            -                           \n19                                            -                           \n20                                            -                           \n21                                            -                           \n22                                            -                           \n23                                            -                           \n24                                            -                           \n\n\n############################################################################################\nACT: Quiet Duo  \u2014  Fri 10 Jul \u00b7 Friday  19:15-19:45  [Main Stage]\n\nPATCH LIST - Quiet Duo\n============================================================================================\n\nSTAGE BOXES\n--------------------------------------------------------------------------------------------\n[A] Box A\n   S01 IN   I06 Playback L  [Stage R]\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[B] Box B\n   S01 IN   I03 Vox 1  [Center]\n   S02 IN   I04 Vox 2  [Center]\n   S03 IN   I05 Bass Drum  [Drums]\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 OUT  O02 Wedge 2  [Center]\n   S12 OUT  O01 Wedge 1  [Center]\n\n[C] Box C\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[D] Box D\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[E] Box E\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[F] Box F\n   S01 IN   I01 Acoustic DI  [Stage L]\n   S02 IN   I02 Acoustic Mic  [Stage L]\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[G] Box G\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\nINPUTS\n--------------------------------------------------------------------------------------------\nCH   NAME                       PATCH    DIR  LOCATION           NOTE\n1    Acoustic DI                F01      IN   Stage L            \n2    Acoustic Mic               F02      IN   Stage L            \n3    Vox 1                      B01      IN   Center             \n4    Vox 2                      B02      IN   Center             \n5    Bass Drum                  B03      IN   Drums              \n6    Playback L                 A01      IN   Stage R            \n7                               -                                \n8                               -                                \n9                               -                                \n10                              -                                \n11                              -                                \n12                              -                                \n13                              -                                \n14                              -                                \n15                              -                                \n16                              -                                \n17                              -                                \n18                              -                                \n19                              -                                \n20                              -                                \n21                              -                                \n22                              -                                \n23                              -                                \n24                              -                                \n25                              -                                \n26                              -                                \n27                              -                                \n28                              -                                \n29                              -                                \n30                              -                                \n31                              -                                \n32                              -                                \n33                              -                                \n34                              -                                \n35                              -                                \n36                              -                                \n37                              -                                \n38                              -                                \n39                              -                                \n40                              -                                \n41                              -                                \n42                              -                                \n43                              -                                \n44                              -                                \n45                              -                                \n46                              -                                \n47                              -                                \n48                              -                                \n49                              -                                \n50                              -                                \n51                              -                                \n52                              -                                \n\nOUTPUTS\n--------------------------------------------------------------------------------------------\nOUT  NAME                       TYPE          PATCH    LOCATION           NOTE\n1    Wedge 1                    Aux           B12      Center             \n2    Wedge 2                    Aux           B11      Center             \n3    IEM 3                      Aux           -        Stage L            \u21b3 direct to monitor desk (local input)\n4                                             -                           \n5                                             -                           \n6                                             -                           \n7                                             -                           \n8                                             -                           \n9                                             -                           \n10                                            -                           \n11                                            -                           \n12                                            -                           \n13                                            -                           \n14                                            -                           \n15                                            -                           \n16                                            -                           \n17                                            -                           \n18                                            -                           \n19                                            -                           \n20                                            -                           \n21                                            -                           \n22                                            -                           \n23                                            -                           \n24                                            -                           \n\n\n############################################################################################\nACT: Brass Machine  \u2014  Fri 10 Jul \u00b7 Friday  20:00-21:00  [Main Stage]\n\nPATCH LIST - Brass Machine\n============================================================================================\n\nSTAGE BOXES\n--------------------------------------------------------------------------------------------\n[A] Box A\n   S01 IN   I01 Kick  [Drums]\n   S02 IN   I02 Snare  [Drums]\n   S03 IN   I03 Trumpet  [Stage L]\n   S04 IN   I06 Lead Vocal  [Center]\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 OUT  O01 Wedge 1  [Center]\n\n[B] Box B\n   S01 IN   I07 Guitar Left  [Stage R]\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 OUT  O03 Wedge 3  [Stage R]\n\n[C] Box C\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[D] Box D\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[E] Box E\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[F] Box F\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[G] Box G\n   S01 IN   I04 Trombone  [Stage L]\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 OUT  O02 Wedge 2  [Stage L]\n\nINPUTS\n--------------------------------------------------------------------------------------------\nCH   NAME                       PATCH    DIR  LOCATION           NOTE\n1    Kick                       A01      IN   Drums              \n2    Snare                      A02      IN   Drums              \n3    Trumpet                    A03      IN   Stage L            \n4    Trombone                   G01      IN   Stage L            \n5    Sax                        -             Stage R            \u21b3 direct to monitor desk (local input)\n6    Lead Vocal                 A04      IN   Center             \n7    Guitar Left                B01      IN   Stage R            \n8                               -                                \n9                               -                                \n10                              -                                \n11                              -                                \n12                              -                                \n13                              -                                \n14                              -                                \n15                              -                                \n16                              -                                \n17                              -                                \n18                              -                                \n19                              -                                \n20                              -                                \n21                              -                                \n22                              -                                \n23                              -                                \n24                              -                                \n25                              -                                \n26                              -                                \n27                              -                                \n28                              -                                \n29                              -                                \n30                              -                                \n31                              -                                \n32                              -                                \n33                              -                                \n34                              -                                \n35                              -                                \n36                              -                                \n37                              -                                \n38                              -                                \n39                              -                                \n40                              -                                \n41                              -                                \n42                              -                                \n43                              -                                \n44                              -                                \n45                              -                                \n46                              -                                \n47                              -                                \n48                              -                                \n49                              -                                \n50                              -                                \n51                              -                                \n52                              -                                \n\nOUTPUTS\n--------------------------------------------------------------------------------------------\nOUT  NAME                       TYPE          PATCH    LOCATION           NOTE\n1    Wedge 1                    Aux           A12      Center             \n2    Wedge 2                    Aux           G12      Stage L            \n3    Wedge 3                    Aux           B12      Stage R            \n4                                             -                           \n5                                             -                           \n6                                             -                           \n7                                             -                           \n8                                             -                           \n9                                             -                           \n10                                            -                           \n11                                            -                           \n12                                            -                           \n13                                            -                           \n14                                            -                           \n15                                            -                           \n16                                            -                           \n17                                            -                           \n18                                            -                           \n19                                            -                           \n20                                            -                           \n21                                            -                           \n22                                            -                           \n23                                            -                           \n24                                            -                           \n\n\n############################################################################################\nACT: Quiet Duo  \u2014  Sat 11 Jul \u00b7 Saturday  17:00-17:40  [Second Stage]\n\nPATCH LIST - Quiet Duo\n============================================================================================\n\nSTAGE BOXES\n--------------------------------------------------------------------------------------------\n[A] Box A\n   S01 IN   I06 Playback L  [Stage R]\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[B] Box B\n   S01 IN   I03 Vox 1  [Center]\n   S02 IN   I04 Vox 2  [Center]\n   S03 IN   I05 Bass Drum  [Drums]\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 OUT  O02 Wedge 2  [Center]\n   S12 OUT  O01 Wedge 1  [Center]\n\n[C] Box C\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[D] Box D\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[E] Box E\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[F] Box F\n   S01 IN   I01 Acoustic DI  [Stage L]\n   S02 IN   I02 Acoustic Mic  [Stage L]\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\n[G] Box G\n   S01 IN   -\n   S02 IN   -\n   S03 IN   -\n   S04 IN   -\n   S05 IN   -\n   S06 IN   -\n   S07 IN   -\n   S08 IN   -\n   S09 IN   -\n   S10 IN   -\n   S11 IN   -\n   S12 IN   -\n\nINPUTS\n--------------------------------------------------------------------------------------------\nCH   NAME                       PATCH    DIR  LOCATION           NOTE\n1    Acoustic DI                F01      IN   Stage L            \n2    Acoustic Mic               F02      IN   Stage L            \n3    Vox 1                      B01      IN   Center             \n4    Vox 2                      B02      IN   Center             \n5    Bass Drum                  B03      IN   Drums              \n6    Playback L                 A01      IN   Stage R            \n7                               -                                \n8                               -                                \n9                               -                                \n10                              -                                \n11                              -                                \n12                              -                                \n13                              -                                \n14                              -                                \n15                              -                                \n16                              -                                \n17                              -                                \n18                              -                                \n19                              -                                \n20                              -                                \n21                              -                                \n22                              -                                \n23                              -                                \n24                              -                                \n25                              -                                \n26                              -                                \n27                              -                                \n28                              -                                \n29                              -                                \n30                              -                                \n31                              -                                \n32                              -                                \n33                              -                                \n34                              -                                \n35                              -                                \n36                              -                                \n37                              -                                \n38                              -                                \n39                              -                                \n40                              -                                \n41                              -                                \n42                              -                                \n43                              -                                \n44                              -                                \n45                              -                                \n46                              -                                \n47                              -                                \n48                              -                                \n49                              -                                \n50                              -                                \n51                              -                                \n52                              -                                \n\nOUTPUTS\n--------------------------------------------------------------------------------------------\nOUT  NAME                       TYPE          PATCH    LOCATION           NOTE\n1    Wedge 1                    Aux           B12      Center             \n2    Wedge 2                    Aux           B11      Center             \n3    IEM 3                      Aux           -        Stage L            \u21b3 direct to monitor desk (local input)\n4                                             -                           \n5                                             -                           \n6                                             -                           \n7                                             -                           \n8                                             -                           \n9                                             -                           \n10                                            -                           \n11                                            -                           \n12                                            -                           \n13                                            -                           \n14                                            -                           \n15                                            -                           \n16                                            -                           \n17                                            -                           \n18                                            -                           \n19                                            -                           \n20                                            -                           \n21                                            -                           \n22                                            -                           \n23                                            -                           \n24                                            -                           \n"
+}
